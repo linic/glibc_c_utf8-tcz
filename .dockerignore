@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-FileCopyrightText: 2026 linic <linic@hotmail.ca>
+
+# What Docker may see of this directory: only what the Dockerfile uses.
+*
+!cache/image-tcz
