@@ -15,7 +15,9 @@ programs then lose or refuse accents, and tmux doesn't start:
 tmux: need UTF-8 locale (LC_CTYPE) but have ANSI_X3.4-1968
 ```
 
-Made with [tcz-kit](https://gitlab.com/linichotmailca/tcz-kit), in `kit/`.
+Made with [tcz-kit](https://gitlab.com/linichotmailca/tcz-kit), in `kit/`, and tested
+in Tiny Core with [qemu-lab](https://gitlab.com/linichotmailca/qemu-lab), in
+`qemu-lab/`.
 
 ## Using it
 
@@ -88,7 +90,7 @@ On Debian or Ubuntu, with Docker and git installed:
 
 ```sh
 git submodule update --init
-make host-setup   # once: the kit's tools (squashfs-tools, zsync, QEMU, ...)
+make host-setup   # once: the tools of both (squashfs-tools, zsync, QEMU, ...)
 make
 ```
 

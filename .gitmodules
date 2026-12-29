@@ -1,3 +1,6 @@
 [submodule "kit"]
 	path = kit
 	url = https://gitlab.com/linichotmailca/tcz-kit.git
+[submodule "qemu-lab"]
+	path = qemu-lab
+	url = https://gitlab.com/linichotmailca/qemu-lab.git

@@ -25,15 +25,27 @@ IMAGE_TCZ_SHA256_glibc_i18n_locale = 70f23588832ea590fb81d016ad03c1b84e2cd83a391
 SOURCE_FILES = $(IMAGE_TCZ:%=$(IMAGE_TCZ_DIR)/%.tcz)
 
 # ---------------------------------------------------------------
-# What kit/tcz.mk needs
+# The extension, for kit/tcz.mk
 
 # Named like Tiny Core's own parts of glibc (glibc_apps, glibc_gconv,
 # glibc_i18n_locale).
 NAME = glibc_c_utf8
 
-# Official programs that act on the locale, for test/run.sh: Tiny Core's
-# own grep and sed are busybox's, which don't.
+# ---------------------------------------------------------------
+# The test (test/run.sh) in Tiny Core, for qemu-lab/extensions.mk
+
+# What has to pass before a release: qemu-lab's "make test".
+RELEASE_TESTS = test
+
+# Official programs that act on the locale: Tiny Core's own grep and sed
+# are busybox's, which don't. deps-scan looks at these too.
 TEST_DEPS = tmux grep sed
+DEPS_SCAN_EXTRA = $(TEST_DEPS)
+
+# For make host-setup: what qemu-lab needs on the build machine.
+HOST_PACKAGES = qemu-system-x86 e2fsprogs
+
+# ---------------------------------------------------------------
 
 LINT_FILES = test/run.sh
 

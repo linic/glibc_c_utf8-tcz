@@ -3,10 +3,9 @@
 # SPDX-FileCopyrightText: 2026 linic <linic@hotmail.ca>
 
 ##################################################################
-# The package's test. Runs inside Tiny Core 17.1 on an emulated 486
-# (the kit's QEMU_CPU), as user tc, after the kit's guest/run.sh loaded
-# glibc_c_utf8.tcz with tce-load, then TEST_DEPS (config.mk). Exit
-# status 0 means it passed.
+# The package's test. Runs inside Tiny Core 17.1 on an emulated 486, as
+# user tc, after qemu-lab loaded glibc_c_utf8.tcz with tce-load, then
+# TEST_DEPS (config.mk). Exit status 0 means it passed.
 #
 #   1. The locale is there, and glibc takes all of its categories.
 #   2. GNU grep and sed, Tiny Core's official ones, see letters where

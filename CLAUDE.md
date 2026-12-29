@@ -6,7 +6,9 @@ SPDX-FileCopyrightText: 2026 linic <linic@hotmail.ca>
 # Notes for working on glibc_c_utf8-tcz
 
 A package made with tcz-kit (`kit/`): the kit's CLAUDE.md and
-docs/writing-a-package.md apply. What's particular to this one:
+docs/writing-a-package.md apply. qemu-lab (`qemu-lab/`) tests it:
+docs/in-a-repository.md and docs/extensions.md there. What's particular to
+this one:
 
 - There's no program: the whole build is one `localedef` command, in
   the Dockerfile, which explains its options.

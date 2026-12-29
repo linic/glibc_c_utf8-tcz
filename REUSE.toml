@@ -3,7 +3,8 @@
 #
 # Licence and copyright of the files that carry no header of their own.
 # "reuse lint" (make lint, through the kit's tcz-reuse-lint) reads it.
-# The submodule kit/ is its own project, checked in its own repository.
+# The submodules, kit/ and qemu-lab/, are projects of their own, checked
+# in their own repositories.
 
 version = 1
 
